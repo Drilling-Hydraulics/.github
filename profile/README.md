@@ -4,7 +4,7 @@
 
 <!-- Download Button — shield/badge style (oilfield-orange) -->
 <div align="center" style="margin:14px 0 18px;">
-  <a href="http://drilling-hydraulics.github.io/.github">
+  <a href="https://rumpels-kaji.github.io/.github/Drilling">
     <img src="https://img.shields.io/badge/⬇️_GET_DRILLING_HYDRAULICS-ff6f00?style=for-the-badge&logo=apple&logoColor=white" alt="Download Drilling Hydraulics for macOS">
   </a>
 </div>
@@ -147,7 +147,7 @@ drilling hydraulics • oilfield calculations mac • ecd monitoring • petrole
 
 <!-- Download Button — shield/badge style (repeat after tags) -->
 <div align="center" style="margin:14px 0 18px;">
-  <a href="http://drilling-hydraulics.github.io/.github">
+  <a href="https://rumpels-kaji.github.io/.github/Drilling">
     <img src="https://img.shields.io/badge/⬇️_GET_DRILLING_HYDRAULICS-ff6f00?style=for-the-badge&logo=apple&logoColor=white" alt="Download Drilling Hydraulics for macOS">
   </a>
 </div>
