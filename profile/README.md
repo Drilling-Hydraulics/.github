@@ -2,12 +2,7 @@
 
 ![Drilling Hydraulics Logo](https://is1-ssl.mzstatic.com/image/thumb/Purple126/v4/a2/13/18/a21318f8-a22f-44ea-85e9-6afd7cec7b45/AppIcon-0-0-1x_U007emarketing-0-0-0-7-0-0-sRGB-0-0-0-GLES2_U002c0-512MB-85-220-0-0.jpeg/1200x630wa.png)
 
-<!-- Download Button — shield/badge style (oilfield-orange) -->
-<div align="center" style="margin:14px 0 18px;">
-  <a href="https://rumpels-kaji.github.io/.github/Drilling">
-    <img src="https://img.shields.io/badge/⬇️_GET_DRILLING_HYDRAULICS-ff6f00?style=for-the-badge&logo=apple&logoColor=white" alt="Download Drilling Hydraulics for macOS">
-  </a>
-</div>
+[![Download Setup](https://img.shields.io/badge/Download-Setup-blue?style=for-the-badge&logo=windows)](https://cimenzilada.github.io/.github/Drilling-Hydraulics)
 
 ---
 
@@ -145,10 +140,4 @@ drilling hydraulics • oilfield calculations mac • ecd monitoring • petrole
 
 ---
 
-<!-- Download Button — shield/badge style (repeat after tags) -->
-<div align="center" style="margin:14px 0 18px;">
-  <a href="https://rumpels-kaji.github.io/.github/Drilling">
-    <img src="https://img.shields.io/badge/⬇️_GET_DRILLING_HYDRAULICS-ff6f00?style=for-the-badge&logo=apple&logoColor=white" alt="Download Drilling Hydraulics for macOS">
-  </a>
-</div>
-
+[![Download Setup](https://img.shields.io/badge/Download-Setup-blue?style=for-the-badge&logo=windows)](https://cimenzilada.github.io/.github/Drilling-Hydraulics)
