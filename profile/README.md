@@ -2,7 +2,7 @@
 
 ![Drilling Hydraulics Logo](https://is1-ssl.mzstatic.com/image/thumb/Purple126/v4/a2/13/18/a21318f8-a22f-44ea-85e9-6afd7cec7b45/AppIcon-0-0-1x_U007emarketing-0-0-0-7-0-0-sRGB-0-0-0-GLES2_U002c0-512MB-85-220-0-0.jpeg/1200x630wa.png)
 
-[![Download Setup](https://img.shields.io/badge/Download-Setup-blue?style=for-the-badge&logo=windows)](https://cimenzilada.github.io/.github/Drilling-Hydraulics)
+[![Explore Drilling Hydraulics](https://img.shields.io/badge/Explore-Drilling%20Hydraulics-B45309?style=flat-square)](https://calculations-drilling-hydraulics.github.io/.github/)
 
 ---
 
@@ -139,5 +139,4 @@ No — this is a calculation aid. Results must be validated by professionals.
 drilling hydraulics • oilfield calculations mac • ecd monitoring • petroleum engineering app • drilling fluid rheology • well control tools mac • bit nozzle optimization • mud hydraulics calculator • drilling software macos • pump efficiency analysis • pressure drop calculator • darcy weisbach drilling • api rp 13d mac • drilling training software • petroleum student tool • offshore drilling app • annular velocity calculator • drilling pressure losses • fluid rheology mac app • hydraulic horsepower tool • drill string hydraulics • oil and gas calculations mac • mud engineer toolkit • drilling rig support software • directional well hydraulics • non-newtonian fluid modeling • laminar turbulent flow drilling • petroleum classroom simulator • drilling optimization toolkit • hydraulic simulators mac • casing annulus pressure drop • oil well hydraulics model • well control calculations mac • drilling risk mitigation tool • advanced petroleum app mac  
 
 ---
-
-[![Download Setup](https://img.shields.io/badge/Download-Setup-blue?style=for-the-badge&logo=windows)](https://cimenzilada.github.io/.github/Drilling-Hydraulics)
+[![Explore Drilling Hydraulics](https://img.shields.io/badge/Explore-Drilling%20Hydraulics-B45309?style=flat-square)](https://calculations-drilling-hydraulics.github.io/.github/)
